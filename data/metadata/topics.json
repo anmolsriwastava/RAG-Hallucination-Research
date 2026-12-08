@@ -1,0 +1,66 @@
+[
+    {
+        "title": "Refunds",
+        "url": "/topics/refunds"
+    },
+    {
+        "title": "Treasury",
+        "url": "/topics/treasury"
+    },
+    {
+        "title": "Payments",
+        "url": "/topics/payments"
+    },
+    {
+        "title": "Invoice",
+        "url": "/topics/invoice"
+    },
+    {
+        "title": "Disputes",
+        "url": "/topics/disputes"
+    },
+    {
+        "title": "Billing",
+        "url": "/topics/billing"
+    },
+    {
+        "title": "Connect Tax Reporting",
+        "url": "/topics/connect-tax-reporting"
+    },
+    {
+        "title": "Privacy",
+        "url": "/topics/privacy"
+    },
+    {
+        "title": "Atlas",
+        "url": "/topics/atlas"
+    },
+    {
+        "title": "Payouts",
+        "url": "/topics/payouts"
+    },
+    {
+        "title": "Verification",
+        "url": "/topics/verification"
+    },
+    {
+        "title": "Third-party integrations",
+        "url": "/topics/third-party-integrations"
+    },
+    {
+        "title": "Connect",
+        "url": "/topics/connect"
+    },
+    {
+        "title": "Account",
+        "url": "/topics/account"
+    },
+    {
+        "title": "Taxes",
+        "url": "/topics/taxes"
+    },
+    {
+        "title": "Getting started",
+        "url": "/topics/getting-started"
+    }
+]

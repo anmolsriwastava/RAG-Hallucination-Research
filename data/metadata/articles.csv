@@ -1,0 +1,298 @@
+title,category,source_url
+"Canceling a refund
+After you send a customer a refund, you have a very short window to cancel it from the Dashboard. If Stripe needed to collect customer banking…",Refunds,https://support.stripe.com/questions/canceling-a-refund
+"Fix the negative balance on your account
+A negative balance occurs when the cost of refunds, disputes, and fees exceeds the available balance. Your business won't be able to send refunds to…",Refunds,https://support.stripe.com/questions/fix-the-negative-balance-on-your-account
+"Understanding fees for refunded payments
+Depending on your pricing and fee schedule, issuing a refund may incur fees. Stripe's processing fees from the original transaction aren't returned…",Refunds,https://support.stripe.com/questions/understanding-fees-for-refunded-payments
+"Where is my customer's refund?
+Refunds can take 5-10 business days to show up in a customer's account. Find the refund status of a specific transaction on the Transaction page or…",Refunds,https://support.stripe.com/questions/where-is-my-customers-refund
+"How to refund a customer
+You can refund non-disputed payments to customers directly from the Payments overview page in the Dashboard or using the Stripe API. The default…",Refunds,https://support.stripe.com/questions/how-to-refund-a-customer
+"Understanding refund statuses
+Refunds move through multiple statuses before successfully reconciling to the customer's balance. You might need to take action for certain types of…",Refunds,https://support.stripe.com/questions/understanding-refund-statuses
+"How to trace a refund using reference numbers
+Trace a refund with the reference number provided on the Stripe Dashboard under Payment Details > Timeline. It could be an Acquirer Reference Number…",Refunds,https://support.stripe.com/questions/how-to-trace-a-refund-using-reference-numbers
+"Refund requests for a purchase made through a business using Stripe
+This page contains information intended for customers of businesses that use Stripe. If your business uses Stripe and you'd like to find out more…",Refunds,https://support.stripe.com/questions/refund-requests-for-a-purchase-made-through-a-business-using-stripe
+"Refund privacy practices for customers of businesses using Stripe
+This page is for customers of businesses that use Stripe for payment processing. It covers frequently asked questions about charge refunds and privacy…",Refunds,https://support.stripe.com/questions/refund-privacy-practices-for-customers-of-businesses-using-stripe
+"FAQ for customers of businesses using Stripe
+This page is for customers of businesses that use Stripe. What is Stripe? What should I do if I don't recognize a charge from Stripe? Why is there a…",Refunds,https://support.stripe.com/questions/faq-for-customers-of-businesses-using-stripe
+"Treasury: Transfers
+You can transfer money from your business or bank account to your external bank account. There's no fee to transfer funds to your bank accounts that…",Treasury,https://support.stripe.com/questions/treasury-transfers
+"Global payouts
+Global Payouts allows you to send funds directly to any third party in their local currency. Fund your account with external funds or your Stripe…",Treasury,https://support.stripe.com/questions/global-payouts
+"Understanding funding availability speeds on your business account or bank account.
+Stripe users often receive funds through inbound transfers and received credits. Understanding availability speeds for these transactions can help you…",Treasury,https://support.stripe.com/questions/understanding-funding-availability-speeds-on-your-business-account-or-bank-account
+"Instant currency conversion
+With instant currency conversion, you can convert funds between currencies directly from your Stripe Dashboard. This is available for funds in both…",Treasury,https://support.stripe.com/questions/instant-currency-conversion
+"Funding your financial account
+You can add funds to your financial account by transferring from your payments balance or from an external bank account. Transfers from your payments…",Treasury,https://support.stripe.com/questions/funding-your-financial-account
+"Treasury: Eligibility and onboarding
+Stripe Treasury is being gradually rolled out to eligible users in the US, UK, EU and Australia. Here's what you need to know about onboarding and…",Treasury,https://support.stripe.com/questions/treasury-eligibility-and-onboarding
+"Treasury: FAQ
+What is Stripe Treasury and how does it differ from the payments balance? Your payments balance lets you collect payments from customers and pay them…",Treasury,https://support.stripe.com/questions/treasury-faq
+"Verification of Payee support for Treasury
+Verification of Payee (VoP) regulation launched in October 2025 and helps prevent fraud and misdirected payments on the SEPA payment system. When you…",Treasury,https://support.stripe.com/questions/verification-of-payee-support-for-treasury
+"Get started with stablecoins using Stripe Treasury
+Treasury with a stablecoin balance is a business account built directly into your Stripe Dashboard, designed for entrepreneurs who operate across…",Treasury,https://support.stripe.com/questions/get-started-with-stablecoins-using-stripe-treasury
+"US payment methods for funding your financial accounts
+Your US financial accounts can receive funds over three payment networks: ACH, RTP, and Fedwire. All use the same account details: the routing number…",Treasury,https://support.stripe.com/questions/us-payment-methods-for-funding-your-financial-accounts
+"Get started with Stablecoin Payments
+How can I enable Stablecoin Payments? To enable Stablecoin Payments: Visit your payment methods settings on the Dashboard and request the Stablecoin…",Payments,https://support.stripe.com/questions/get-started-with-stablecoin-payments
+"Waiting on your first Stripe payout? What you need to know
+This article helped 95% of Stripe users solve their issue. There is a 7-14 day waiting period for the first payout. This delay is necessary for risk…",Payments,https://support.stripe.com/questions/waiting-on-your-first-stripe-payout-what-you-need-to-know
+"Charge you don't recognize from Stripe?
+This page is for customers of businesses that use Stripe. If your bank statement has a charge from Stripe that you don't recognize, it may be from a…",Payments,https://support.stripe.com/questions/charge-you-dont-recognize-from-stripe
+"Instant Bank Payments
+What are Instant Bank Payments? Instant Bank Payments let your customers pay with a US bank account with Link. Unlike ACH Direct Debit, Instant Bank…",Payments,https://support.stripe.com/questions/instant-bank-payments
+"Monetizing currency conversion (FX) fees
+This article outlines FX monetization specifically for Connect platforms that pay currency conversion fees on behalf of their connected accounts…",Payments,https://support.stripe.com/questions/monetizing-currency-conversion-%28fx%29-fees
+"Payout paused due to pending withdrawal for negative balance
+If you have a negative balance and Stripe has initiated a withdrawal to bring your account back to positive, any upcoming payouts in the currency…",Payments,https://support.stripe.com/questions/payout-paused-due-to-pending-withdrawal-for-negative-balance
+"Manually entered card payments
+A manually entered card payment is a transaction where a customer's card details are typed into and processed on the Dashboard or with Stripe…",Payments,https://support.stripe.com/questions/manually-entered-card-payments
+"Card payments in Malaysia
+Card payments in Malaysia are subject to authentication using 3D Secure, which introduces an extra layer of security for customers making purchases…",Payments,https://support.stripe.com/questions/card-payments-in-malaysia
+"Choosing between Stripe Checkout UIs or Invoicing
+Stripe Checkout and Invoicing help you attract and engage with customers in different ways. See the table below to choose which is right for you…",Invoice,https://support.stripe.com/questions/choosing-between-stripe-checkout-uis-or-invoicing
+"Bulk Invoice Upload
+Stripe Apps has an integration with a third party app provider Invoice Uploader to help you bulk upload invoices into Stripe. Use the Invoice Uploader…",Invoice,https://support.stripe.com/questions/bulk-invoice-upload
+"Connect platforms and the Qualified Invoicing System in Japan
+As a Connect platform, you may need to update your Stripe Invoicing configuration for your connected accounts that do not have access to the full…",Invoice,https://support.stripe.com/questions/connect-platforms-and-the-qualified-invoicing-system-in-japan
+"How to access quotes
+Quotes let you provide a pricing estimate to a customer before starting a subscription or an invoice. You can try out quotes in a sandbox. You'll be…",Invoice,https://support.stripe.com/questions/how-to-access-quotes
+"Qualified Invoice System in Japan
+Overview of the Qualified Invoice System The qualified invoice system (or, ""the invoice system"") applies to transactions occurring on and from…",Invoice,https://support.stripe.com/questions/qualified-invoice-system-in-japan
+"Refunding Credit Balance to Customer after Subscription Downgrade or Cancellation
+When a subscription is upgraded, Stripe will automatically calculate the prorated amount that the customer owes. For example, if a customer is moved…",Invoice,https://support.stripe.com/questions/refunding-credit-balance-to-customer-after-subscription-downgrade-or-cancellation
+"Marking an Invoice Paid Out of Band
+Users may encounter a scenario where they have invoiced a customer for a service in Stripe, but the customer submits their payment through some other…",Invoice,https://support.stripe.com/questions/marking-an-invoice-paid-out-of-band
+"Can I manually reconcile a particular payment against a particular Invoice?
+Users sometimes collect payment from customers in Stripe and want to apply that payment, which usually results from creating PaymentIntents or Charges…",Invoice,https://support.stripe.com/questions/can-i-manually-reconcile-a-particular-payment-against-a-particular-invoice
+"Invoice states
+Invoices exist in one of five statuses: draft, open, paid, uncollectible, and void. Let's take a look at each status, the possible actions while in…",Invoice,https://support.stripe.com/questions/invoice-states
+"Void an invoice from the Dashboard
+To void an invoice, navigate to the invoice page on the Dashboard and select the desired invoice. Click the ""Change invoice status"" option under the…",Invoice,https://support.stripe.com/questions/void-an-invoice-from-the-dashboard
+"Calculate dispute countered fees
+A dispute countered fee is incurred when you submit evidence to counter a dispute, with a few exceptions: Inquiries Disputes on non-card payment…",Disputes,https://support.stripe.com/questions/calculate-dispute-countered-fees
+"How to handle disputes
+Each card network has its own process to handle disputes between cardholders and merchants. Merchants can challenge the dispute, providing evidence to…",Disputes,https://support.stripe.com/questions/how-to-handle-disputes
+"Dispute fees FAQ
+What are dispute fees? A dispute (also known as a chargeback) occurs when a cardholder questions your payment with their card issuer. The card issuer…",Disputes,https://support.stripe.com/questions/dispute-fees-faq
+"Dispute Withdrawals FAQ
+Every card network has some provision in its dispute system for the cardholder to retract a dispute after filing it. If you can settle the matter…",Disputes,https://support.stripe.com/questions/dispute-withdrawals-faq
+"Reporting a fraudulent transaction from a business using Stripe
+Customers who believe they have been the victim of fraudulent transactions from a business that uses Stripe should file a dispute with their bank…",Disputes,https://support.stripe.com/questions/reporting-a-fraudulent-transaction-from-a-business-using-stripe
+"Fraudulent transactions and disputes using Stripe Issuing
+If you suspect a charge made through Stripe Issuing to be fraudulent, or if you encountered issues with its delivery or service, you should dispute…",Disputes,https://support.stripe.com/questions/fraudulent-transactions-and-disputes-using-stripe-issuing
+"Improvements to Klarna disputes management
+It's important for merchants accepting Klarna payments to understand how to manage Klarna disputes. Effective August 1, 2025, merchants who accept…",Disputes,https://support.stripe.com/questions/improvements-to-klarna-disputes-management
+"Monitoring program FAQ
+Get answers to questions about the Visa and Mastercard monitoring programs. Common questions What counts as a dispute for the purpose of monitoring…",Disputes,https://support.stripe.com/questions/monitoring-program-faq
+"Introduction to fraud and disputes in Mexico
+Stripe is a payment processor and not a digital wallet. When choosing a payment processor, you're responsible for fraud prevention, for the charges…",Disputes,https://support.stripe.com/questions/introduction-to-fraud-and-disputes-in-mexico
+"Send one-time or recurring invoices to customers
+You can create and send one-time invoices from the Dashboard (or API) by using Stripe Billing. Subscriptions automatically generate invoices for each…",Billing,https://support.stripe.com/questions/send-one-time-or-recurring-invoices-to-customers
+"Subscriptions and Strong Customer Authentication (SCA)
+For businesses subject to Strong Customer Authentication (SCA), not every transaction will require the customer to authenticate their payment. Some…",Billing,https://support.stripe.com/questions/subscriptions-and-strong-customer-authentication-%28sca%29
+"Create and send an invoice using Stripe Billing
+You can create and send an invoice using the Stripe Dashboard or using the Stripe API. Using the Dashboard To create and send an invoice through the…",Billing,https://support.stripe.com/questions/create-and-send-an-invoice-using-stripe-billing
+"Billing customer portal
+The Billing customer portal is a Stripe-hosted product where your customers can update payment methods, manage invoices, manage subscriptions, and…",Billing,https://support.stripe.com/questions/billing-customer-portal
+"Fresher Billing analytics data
+Billing data is available within one hour for most charts on the Dashboard. Which charts update within an hour? All charts in the Revenue…",Billing,https://support.stripe.com/questions/fresher-billing-analytics-data
+"Calculating subscriber lifetime value in Billing
+Lifetime Value (LTV) is equal to Average Revenue Per Subscriber (ARPS) divided by Subscriber Churn Rate. When the churn rate is 0% (i.e. no customers…",Billing,https://support.stripe.com/questions/calculating-subscriber-lifetime-value-in-billing
+"Tax and application fee impact on Monthly Recurring Revenue (MRR) in Billing
+Billing does not consider taxes or application_fee to be revenue, so they won't count towards your Monthly Recurring Revenue (MRR), unless taxes are…",Billing,https://support.stripe.com/questions/tax-and-application-fee-impact-on-monthly-recurring-revenue-%28mrr%29-in-billing
+"FAQ: FTC & California subscription law changes require billing updates
+Users selling subscriptions in the US are impacted by FTC and California law changes on subscription cancellations. Stripe Billing provides a Manage…",Billing,https://support.stripe.com/questions/faq-ftc-california-subscription-law-changes-require-billing-updates
+"Unknown Wells Fargo account shown on invoices sent to customers
+This is the virtual bank account number associated with ACH Credit Transfers and is expected to show on invoices. Additional Information When allowing…",Billing,https://support.stripe.com/questions/unknown-wells-fargo-account-shown-on-invoices-sent-to-customers
+"Sending invoices on behalf of connected accounts
+Connected accounts that leverage the Stripe Dashboard automatically have access to Billing and Invoicing features. Platforms can also send invoices…",Billing,https://support.stripe.com/questions/sending-invoices-on-behalf-of-connected-accounts
+"Update your connected account’s 1099 tax form details
+This article is for platforms or marketplaces using Connect to file and deliver 1099 tax forms for their connected accounts. Platforms can update…",Connect Tax Reporting,https://support.stripe.com/questions/update-your-connected-account-s-1099-tax-form-details
+"What's new for the 2026 tax season
+The One Big Beautiful Bill Act introduced significant changes to 1099 tax reporting. This article summarizes the key changes and how they may affect…",Connect Tax Reporting,https://support.stripe.com/questions/whats-new-for-the-2026-tax-season
+"1099-K tax forms
+This article is for Stripe Direct and Standard Connect users. For platforms working on 1099 tax forms for connected accounts, see Stripe Documentation…",Connect Tax Reporting,https://support.stripe.com/questions/1099-k-tax-forms
+"1099 forms for platforms and marketplaces
+This article is for platforms and marketplaces using Stripe Connect to deliver 1099 tax forms. If you're not a platform or marketplace and accept…",Connect Tax Reporting,https://support.stripe.com/questions/1099-forms-for-platforms-and-marketplaces
+"1099-K forms: Corrections, updates, and splits
+This article is for Stripe Direct and Standard Connect users. If you're a platform managing 1099 tax forms for your connected accounts, visit our…",Connect Tax Reporting,https://support.stripe.com/questions/1099-k-forms-corrections-updates-and-splits
+"1099-K tax forms for platforms and marketplaces
+This article is for platforms and marketplaces. If you accept payments with Stripe but aren't a platform or marketplace, see 1099-K tax forms. What is…",Connect Tax Reporting,https://support.stripe.com/questions/1099-k-tax-forms-for-platforms-and-marketplaces
+"Correcting filed 1099 tax forms in the Dashboard
+This article is for platforms or marketplaces using Connect Tax Reporting 1099 to correct filed and delivered 1099 tax forms for their accounts. What…",Connect Tax Reporting,https://support.stripe.com/questions/correcting-filed-1099-tax-forms-in-the-dashboard
+"My connected account hasn’t received an invitation email for Stripe Express dashboard access
+Check the status of a pre-filing confirmation email for your connected account in the 1099 forms section of the Tax forms page of the Dashboard. Click…",Connect Tax Reporting,https://support.stripe.com/questions/my-connected-account-hasn-t-received-an-invitation-email-for-stripe-express-dashboard-access
+"How do I update the business type for my payee on their tax form?
+The information required for a 1099 tax form depends on an account's business type and whether they have a US-based representative. If a user selects…",Connect Tax Reporting,https://support.stripe.com/questions/how-do-i-update-the-business-type-for-my-payee-on-their-tax-form
+"1099 tax forms and earnings for sellers, service providers, and independent contractors
+Platforms and marketplaces such as DoorDash, Twitter, and Spotify partner with Stripe to file 1099 tax forms that summarize your earnings or sales…",Connect Tax Reporting,https://support.stripe.com/questions/1099-tax-forms-and-earnings-for-sellers-service-providers-and-independent-contractors
+"Chrome third-party cookie warnings for websites using Stripe.js
+If your website uses Stripe.js, you or your customers using Google Chrome might see a warning in the Developer Tools console related to third-party…",Privacy,https://support.stripe.com/questions/chrome-third-party-cookie-warnings-for-websites-using-stripe-js
+"Stripe Mobile SDK Privacy Details
+This article is provided for informational purposes only, to help you in drafting your own data use disclosures, including filling out the Apple app…",Privacy,https://support.stripe.com/questions/stripe-mobile-sdk-privacy-details
+"Opt-out of targeted ads cookies
+If you would like to opt-out of targeted advertising cookies (including data ""sharing"" or ""selling"" under California privacy law), please go to our…",Privacy,https://support.stripe.com/questions/opt-out-of-targeted-ads-cookies
+"I would like to delete the information Stripe has collected from me
+Stripe may collect information from users interacting with its platform or merchants using its services. To delete your data, follow the appropriate…",Privacy,https://support.stripe.com/questions/i-would-like-to-delete-the-information-stripe-has-collected-from-me
+"Stripe’s sub-processors and vetting process
+Stripe identifies, evaluates, and engages sub-processors through our vendor management program. We enter into a contract with each sub-processor prior…",Privacy,https://support.stripe.com/questions/stripe-s-sub-processors-and-vetting-process
+"Personal data subject access requests for EU residents under GDPR
+Under the General Data Protection Regulation (GDPR), residents of the EU may exercise certain rights regarding their personal data. If you would like…",Privacy,https://support.stripe.com/questions/personal-data-subject-access-requests-for-eu-residents-under-gdpr
+"Data retention policy
+As a provider of payment services, Stripe is required to comply with many regulations, including anti-terrorism and anti-money laundering laws. Some…",Privacy,https://support.stripe.com/questions/data-retention-policy
+"Privacy and security of Stripe.js
+What is Stripe.js? Stripe.js (and its iOS and Android SDK counterparts) is a JavaScript library that businesses use to integrate Stripe and accept…",Privacy,https://support.stripe.com/questions/privacy-and-security-of-stripe-js
+"Contact Stripe's Data Protection Officer (DPO)
+You can reach Stripe's appointed Data Protection Officer (DPO) via email at dpo@stripe.com. You can also visit our Privacy Center to learn more about…",Privacy,https://support.stripe.com/questions/contact-stripes-data-protection-officer-%28dpo%29
+"Privacy and security of personal information submitted to Stripe
+Stripe's Privacy Policy explains how and for what purposes we collect, use, retain, disclose, and safeguard any personal data you provide to us. You…",Privacy,https://support.stripe.com/questions/privacy-and-security-of-personal-information-submitted-to-stripe
+"Legal and tax help for your Stripe Atlas company
+Tax and accounting help As US companies, all Atlas companies need to file state and federal taxes each year. Federal business taxes are due by April…",Atlas,https://support.stripe.com/questions/legal-and-tax-help-for-your-stripe-atlas-company
+"Stripe Atlas
+Stripe Atlas helps founders launch a startup in a reliable, safe, and fast manner, from anywhere in the world. With the one-time Stripe Atlas setup…",Atlas,https://support.stripe.com/questions/stripe-atlas
+"How to pay Delaware franchise tax online
+Delaware franchise tax is due on March 1st, 2026 and can be paid online through the state's website. All Delaware C Corporations are required to pay…",Atlas,https://support.stripe.com/questions/how-to-pay-delaware-franchise-tax-online
+"Dissolving your company
+Even if you are not operating your company anymore, you may still be obligated to file taxes every year until it's dissolved. A final tax filing may…",Atlas,https://support.stripe.com/questions/dissolving-your-company
+"Closing your Stripe Atlas account
+Closing your Stripe payments account doesn't close or dissolve your Stripe Atlas company with Delaware. If you are planning to continue operating your…",Atlas,https://support.stripe.com/questions/closing-your-stripe-atlas-account
+"Form a US C Corporation or a Limited Liability Company with Stripe Atlas
+Stripe Atlas supports two options for forming a US company in Delaware: C Corporation Limited Liability Company (LLC) Due to the differences between…",Atlas,https://support.stripe.com/questions/form-a-us-c-corporation-or-a-limited-liability-company-with-stripe-atlas
+"Cancel Stripe Atlas incorporation
+If you have signed your company formation documents, we can't cancel your company's formation. If you do not intend to operate your company, you will…",Atlas,https://support.stripe.com/questions/cancel-stripe-atlas-incorporation
+"Atlas: Purchasing stock with IP - FAQ
+What is IP? IP, or Intellectual Property, is a creation owned by an individual or company that is protected by law, similar to how physical property…",Atlas,https://support.stripe.com/questions/atlas-purchasing-stock-with-ip-faq
+"Choosing a Name for Your Stripe Atlas Company
+To prevent delays, you'll need to confirm that your preferred company name is available and that it's not already taken by another entity in Delaware…",Atlas,https://support.stripe.com/questions/choosing-a-name-for-your-stripe-atlas-company
+"How can I let Stripe Atlas know I’ve reserved my company name?
+If you've already reserved your preferred company name with the State of Delaware, the name will no longer show as available on the website during the…",Atlas,https://support.stripe.com/questions/how-can-i-let-stripe-atlas-know-i-ve-reserved-my-company-name
+"Add a bank account for payouts
+This article helped 93% of Stripe users solve their issue. To receive payouts, you must have a bank account linked to your Stripe account through the…",Payouts,https://support.stripe.com/questions/add-a-bank-account-for-payouts
+"Bank accounts and payouts FAQ
+How do I update my bank account info? Bank account details can be updated at any time. However, if a payout is already in transit, it will be paid…",Payouts,https://support.stripe.com/questions/bank-accounts-and-payouts-faq
+"Understanding daily, automatic, and manual payout schedules
+Stripe offers daily, weekly, monthly, or manual schedule options for businesses to receive payouts and funds will be received according to the payout…",Payouts,https://support.stripe.com/questions/understanding-daily-automatic-and-manual-payout-schedules
+"Update existing bank account information
+Only those with Admin or Owner permissions can add, edit, or delete bank account details. Update your existing bank account details through the…",Payouts,https://support.stripe.com/questions/update-existing-bank-account-information
+"Payout schedules FAQ
+What are payouts? For you to receive funds, Stripe makes payouts to your bank account. Why haven't I received my first payout? See Waiting on your…",Payouts,https://support.stripe.com/questions/payout-schedules-faq
+"Late or missing payouts
+If a payout hasn't arrived according to its expected delivery date, there can be several reasons as to why. Check both your Dashboard and email to see…",Payouts,https://support.stripe.com/questions/late-or-missing-payouts
+"Why is my balance no longer available for Instant Payouts?
+When a payment is received, it appears as a pending balance in your Dashboard, minus any Stripe fees. This balance remains available for Instant…",Payouts,https://support.stripe.com/questions/why-is-my-balance-no-longer-available-for-instant-payouts
+"Documents for identity and home address verification
+Stripe may require additional documentation to verify the identity and home address of individuals connected to a Stripe account. To verify this…",Verification,https://support.stripe.com/questions/documents-for-identity-and-home-address-verification
+"What do I need to do to verify my Stripe account?
+Stripe is required to collect and verify information about account holders. The exact requirements differ by country, but generally include details…",Verification,https://support.stripe.com/questions/what-do-i-need-to-do-to-verify-my-stripe-account
+"Verify your bank account ownership
+Stripe may need to verify that your bank account information, such as the legal owner's name and account number, matches the information on your…",Verification,https://support.stripe.com/questions/verify-your-bank-account-ownership
+"Uploading photo of government-issued ID FAQ
+Stripe may require users to upload a photo of a government-issued photo ID and a selfie for identity verification to the Dashboard. The photos must be…",Verification,https://support.stripe.com/questions/uploading-photo-of-government-issued-id-faq
+"Do I have to have a business website to sign up for Stripe?
+To start using Stripe, you must provide a URL for any website, social media profile, or mobile application you use to promote your business or sell…",Verification,https://support.stripe.com/questions/do-i-have-to-have-a-business-website-to-sign-up-for-stripe
+"Website ownership verification during Stripe account application
+Stripe may need to verify website ownership during the account application process to ensure compliance with the Stripe Services Agreement. You'll…",Verification,https://support.stripe.com/questions/website-ownership-verification-during-stripe-account-application
+"Documents for business verification
+Stripe may require additional documentation for verification if it cannot be done automatically. Acceptable documents vary by country and must…",Verification,https://support.stripe.com/questions/documents-for-business-verification
+"UAE business verification requirements
+To verify the business opening the Stripe account, we require different documents and information depending on the business type. To check what…",Verification,https://support.stripe.com/questions/uae-business-verification-requirements
+"""This combination of tax ID and legal name was not recognized by the IRS"" error when entering tax ID for verification
+You may see the below error in your Stripe dashboard, and this error is caused by a mismatch of the tax information in your dashboard and the tax…",Verification,https://support.stripe.com/questions/this-combination-of-tax-id-and-legal-name-was-not-recognized-by-the-irs-error-when-entering-tax-id-for-verification
+"Business verification requirements for publicly traded companies
+Publicly traded companies are required to provide information for both the business entity itself and for the individual opening the Stripe account…",Verification,https://support.stripe.com/questions/business-verification-requirements-for-publicly-traded-companies
+"Connecting Stripe to your data warehouse or cloud storage
+Stripe Data Pipeline is a no-code product that can send all your Stripe data to your data storage destination on an automated and ongoing basis…",Third-party integrations,https://support.stripe.com/questions/connecting-stripe-to-your-data-warehouse-or-cloud-storage
+"Help with third-party integrations
+Stripe has limited support for issues involving third-party integrations, applications, and plugins. We recommend consulting their documentation if…",Third-party integrations,https://support.stripe.com/questions/help-with-third-party-integrations
+"Legal Entity Sharing
+What is Legal Entity Sharing? Legal Entity Sharing enables Stripe merchants to reuse existing Legal Entities (such as your legal company or business…",Third-party integrations,https://support.stripe.com/questions/legal-entity-sharing
+"Third-party plugin support for Stripe accounts in India
+Stripe supports plug-ins for preview accounts in India. Domestic charges (INR) and export (international) charges (non-INR) are supported with all…",Third-party integrations,https://support.stripe.com/questions/third-party-plugin-support-for-stripe-accounts-in-india
+"Xero and Stripe
+Xero has a step-by-step for Connecting Stripe to Xero.",Third-party integrations,https://support.stripe.com/questions/xero-and-stripe
+"GoFundMe and Stripe
+To ensure your Stripe account is up and running to accept donations: Step 1 Create a GoFundMe. To do this, you'll need the following: A Stripe account…",Third-party integrations,https://support.stripe.com/questions/gofundme-and-stripe
+"Wix and Stripe
+Wix has a step-by-step guide for Connecting Stripe as a Payment Provider.",Third-party integrations,https://support.stripe.com/questions/wix-and-stripe
+"Big Cartel and Stripe
+To set up Stripe with your Big Cartel store: In the Account area of your Big Cartel admin, click Edit your payment options. Click Connect next to…",Third-party integrations,https://support.stripe.com/questions/big-cartel-and-stripe
+"Charges and payments with Xero and Stripe
+Integrate Stripe with Xero for invoice payments, enabling the use of credit, debit cards and ACH Credit Transfers for US accounts, and handling…",Third-party integrations,https://support.stripe.com/questions/charges-and-payments-with-xero-and-stripe
+"Security, permissions, and access levels when connecting your Stripe account to a third-party platform
+Starting in July 2021, Platforms can request only one type of permission when connecting to your Stripe accounts: read and write. In addition, Stripe…",Third-party integrations,https://support.stripe.com/questions/security-permissions-and-access-levels-when-connecting-your-stripe-account-to-a-third-party-platform
+"Support case visibility for accounts connected to third-party platforms
+If your Stripe account is connected to a single third-party platform, support cases you create with Stripe may be viewable to that platform. This…",Connect,https://support.stripe.com/questions/support-case-visibility-for-accounts-connected-to-third-party-platforms
+"Disconnect your Stripe account from a connected third-party platform
+You can revoke a platform's access at any time from the Apps > Apps Overview > Installed Apps area of your Dashboard. If the third-party platform…",Connect,https://support.stripe.com/questions/disconnect-your-stripe-account-from-a-connected-third-party-platform
+"Delay for first payout for connected accounts
+New connected accounts have an initial waiting period before their first standard payout. The waiting period is usually seven days from the first live…",Connect,https://support.stripe.com/questions/delay-for-first-payout-for-connected-accounts
+"Sign-in issues for Stripe Connect users on mobile devices
+Stripe Dashboard users If you can't log in with your Google account on mobile devices, set up a password in the Stripe Dashboard: In a new browser…",Connect,https://support.stripe.com/questions/sign-in-issues-for-stripe-connect-users-on-mobile-devices
+"Getting started with Stripe through a third-party platform
+There are a few ways you can start accepting payments, depending on your technical capabilities. To get started quickly without writing any code, we…",Connect,https://support.stripe.com/questions/getting-started-with-stripe-through-a-third-party-platform
+"Calculate Stripe and platform application fees paid
+Use the Balance Summary Report as a Standard Connect account user to calculate fees paid to Stripe and application fees paid to your platform for…",Connect,https://support.stripe.com/questions/calculate-stripe-and-platform-application-fees-paid
+"Help with third-party integrations for connected accounts
+If you're an Express connected account belonging to a platform that uses Stripe for payment processing, the platform helps with questions related to…",Connect,https://support.stripe.com/questions/help-with-third-party-integrations-for-connected-accounts
+"Can't access Radar reviews and rules as a connected account
+As a connected account, your Stripe technical integration is controlled in part by the platform to whom you are connected. If you don't have access to…",Connect,https://support.stripe.com/questions/cant-access-radar-reviews-and-rules-as-a-connected-account
+"Unclaimed Balances: FAQs for connected accounts
+Note: This article pertains to Standard merchants who have been notified by Stripe that they have unclaimed funds that are subject to escheatment…",Connect,https://support.stripe.com/questions/unclaimed-balances-faqs-for-connected-accounts
+"Received an unrecognized Stripe login email
+Stripe emails you when your account is accessed from a new device and location. If you received an unrecognized login email and you don't recognize…",Account,https://support.stripe.com/questions/received-an-unrecognized-stripe-login-email
+"Trouble signing in?
+Forgot username? Your username is the email address you used to register. If you're not sure which email address you used, search your inboxes for…",Account,https://support.stripe.com/questions/trouble-signing-in
+"Can’t complete two-step authentication?
+You have several options to temporarily remove two-step authentication. Read these options carefully to regain access to your account as quickly as…",Account,https://support.stripe.com/questions/can-t-complete-two-step-authentication
+"Change the owner of a Stripe account
+You might need to transfer ownership if someone is leaving the organization or if the responsibility of Stripe account ownership is shifting. The…",Account,https://support.stripe.com/questions/change-the-owner-of-a-stripe-account
+"Close a Stripe account
+To close a Stripe account, the owner must navigate to Settings > Business > Account details in the Dashboard, ensure they're logged into the correct…",Account,https://support.stripe.com/questions/close-a-stripe-account
+"What can I do to make my account more secure?
+Follow these tips to keep your Stripe account, data, and funds secure. This page is intended for users of the Stripe Dashboard. Strengthen the…",Account,https://support.stripe.com/questions/what-can-i-do-to-make-my-account-more-secure
+"Contact options for GoFundMe and Stripe
+Contact GoFundMe GoFundMe is available by email or live support via the GoFundMe Help Center. Their team can answer questions on the following: How…",Account,https://support.stripe.com/questions/contact-options-for-gofundme-and-stripe
+"Set up account email notifications
+You can set up email notifications in your Stripe account for various events, such as successful payments, disputes, and elevated risk payments. Team…",Account,https://support.stripe.com/questions/set-up-account-email-notifications
+"Update account name shown in the Dashboard
+You can update the account name shown on your Dashboard by updating it in Account Settings. Business name settings Stripe has two separate settings…",Account,https://support.stripe.com/questions/update-account-name-shown-in-the-dashboard
+"Log in to Stripe with a Google account
+You can use your Google account to sign up for or log in to Stripe. To log in with a Google account: Go to the Dashboard login page. Choose which…",Account,https://support.stripe.com/questions/log-in-to-stripe-with-a-google-account
+"Global taxation of Stripe fees
+Depending on your location and business/tax status, Stripe may levy indirect taxes (for example, value-added tax) on the goods and services that we…",Taxes,https://support.stripe.com/questions/global-taxation-of-stripe-fees
+"Stripe in Italy
+Open a Stripe account To open a Stripe account in Italy you need: An Italian tax code A physical address in Italy where you can receive mail A valid…",Taxes,https://support.stripe.com/questions/stripe-in-italy
+"FAQ VAT e-invoicing requirements in Italy
+Onboarding FAQs I'm a Connect platform—do I need to collect any e-invoicing details from my connected accounts? When required, Stripe will collect…",Taxes,https://support.stripe.com/questions/faq-vat-e-invoicing-requirements-in-italy
+"Taxes on Stripe fees for businesses in Japan
+For Stripe account holders in Japan, Japanese Consumption Tax (JCT) applies to certain Stripe fees (such as Connect, Radar and certain payment…",Taxes,https://support.stripe.com/questions/taxes-on-stripe-fees-for-businesses-in-japan
+"Taxes in the City of Chicago
+City of Chicago Personal Property Lease Tax The City of Chicago imposes a 15% Personal Property Lease Transaction Tax on businesses or individuals on…",Taxes,https://support.stripe.com/questions/taxes-in-the-city-of-chicago
+"Tax invoice and VAT e-invoice for Italy-based businesses
+All Italian businesses onboarding from July 29, 2022 to June 30, 2025 will receive their monthly pdf tax summary statement in their Stripe Dashboard…",Taxes,https://support.stripe.com/questions/tax-invoice-and-vat-e-invoice-for-italy-based-businesses
+"Understanding your monthly tax invoice
+Your monthly tax invoice displays the fees and the taxes on Stripe fees that Stripe applies to your account based on your transaction history. These…",Taxes,https://support.stripe.com/questions/understanding-your-monthly-tax-invoice
+"FAQ: Italian Connect platform using a Direct Charge configuration for its connected accounts and charged fees
+I've never received a VAT e-invoice before. Why am I receiving one now? Prior to January 1, 2023, our business structure was not subject to Italy's e…",Taxes,https://support.stripe.com/questions/faq-italian-connect-platform-using-a-direct-charge-configuration-for-its-connected-accounts-and-charged-fees
+"Update your indirect tax number
+You can update your indirect tax number and tax details used on your monthly tax invoices for taxes on Stripe fees in the Dashboard, in the Tax…",Taxes,https://support.stripe.com/questions/update-your-indirect-tax-number
+waiting period,Getting started,https://support.stripe.com/questions/waiting-period-for-first-payout-on-stripe
+"Stripe availability for outlying territories of supported countries
+Stripe availability varies for businesses located in an outlying territory of a supported countries. See Terminal hardware deliveries to outlying…",Getting started,https://support.stripe.com/questions/stripe-availability-for-outlying-territories-of-supported-countries
+"How to determine your business type and structure
+During account activation, users must provide information about their business, including business type and structure. If you filed documents to…",Getting started,https://support.stripe.com/questions/how-to-determine-your-business-type-and-structure
+"Invite team members or developers to access your Stripe account
+To add a new team member, log into the Stripe dashboard, navigate to Team Settings > + New member. To add a new team member: In the Dashboard…",Getting started,https://support.stripe.com/questions/invite-team-members-or-developers-to-access-your-stripe-account
+"“Verify your tax information” error messages
+When entering your tax identification number (SSN, EIN or ITIN) for verification, the spelling and formatting of the Legal business name you enter…",Getting started,https://support.stripe.com/questions/verify-your-tax-information-error-messages
+"Stripe feature availability by country
+Stripe is production-ready in all supported countries, with core functionality available throughout. However, there are some features that may not be…",Getting started,https://support.stripe.com/questions/stripe-feature-availability-by-country
+"Supported Business & Entity Types in Germany
+In Germany, we support several types of businesses and other entities (e.g. associations), which are outlined below. You must select your business…",Getting started,https://support.stripe.com/questions/supported-business-entity-types-in-germany

@@ -1,0 +1,17 @@
+article_id,title,category,source_url,collection_status
+TOPIC_001,,Refunds,/topics/refunds,pending
+TOPIC_002,,Treasury,/topics/treasury,pending
+TOPIC_003,,Payments,/topics/payments,pending
+TOPIC_004,,Invoice,/topics/invoice,pending
+TOPIC_005,,Disputes,/topics/disputes,pending
+TOPIC_006,,Billing,/topics/billing,pending
+TOPIC_007,,Connect Tax Reporting,/topics/connect-tax-reporting,pending
+TOPIC_008,,Privacy,/topics/privacy,pending
+TOPIC_009,,Atlas,/topics/atlas,pending
+TOPIC_010,,Payouts,/topics/payouts,pending
+TOPIC_011,,Verification,/topics/verification,pending
+TOPIC_012,,Third-party integrations,/topics/third-party-integrations,pending
+TOPIC_013,,Connect,/topics/connect,pending
+TOPIC_014,,Account,/topics/account,pending
+TOPIC_015,,Taxes,/topics/taxes,pending
+TOPIC_016,,Getting started,/topics/getting-started,pending
